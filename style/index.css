@@ -1,0 +1,464 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    font-family: 'oswald', sans-serif;
+}
+
+header .menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 70px;
+    background-color: #2c2c2c;
+}
+
+.sect1 {
+    background-image: url('../assets/images/background.png');
+    height: 125vh;
+}
+
+.sect1 h1 {
+    color: white;
+    font-size: 150px;
+    padding-top: 300px;
+    margin-left: 7%;
+    font-weight: 100;
+    font-family: 'Oswald';
+
+}
+
+.sect1 p {
+    color: white;
+    font-size: 26px;
+    margin-top: 5px;
+    margin-left: 7%;
+    width: 40%;
+}
+
+.sect1 button {
+    margin-left: 7%;
+    margin-top: 20px;
+    padding: 15px 48px;
+    font-size: 18px;
+    background-color: #ff5a00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.sect2 {
+    background-color: #ff5a00;
+}
+
+.sect2 h2 {
+    color: white;
+    text-align: center;
+    padding: 60px 0 20px 0;
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'Oswald';
+}
+
+.sect2 p {
+    color: white;
+    text-align: center;
+    padding: 0 20% 0;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 70px 0;
+}
+
+.cards .card1 {
+    width: 300px;
+    background: #2c2c2c;
+    text-align: center;
+    color: #fff;
+}
+
+.card2 {
+    width: 300px;
+    background: #2c2c2c;
+    text-align: center;
+    color: #fff;
+}
+
+.card3 {
+    width: 300px;
+    background: #2c2c2c;
+    text-align: center;
+    color: #fff;
+}
+
+.cards img {
+    width: 100%;
+    height: 280px; 
+}
+
+.cards h3 {
+    margin: 20px 0 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.cards p {
+    font-size: 18px;
+    padding: 0 20px 20px;
+}
+
+.sect3 {
+    background-color: #2c2c2c;
+}
+
+.sect3 h2 {
+    color: white;
+    text-align: center;
+    padding: 60px 0 20px 0;
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'Oswald';
+}
+
+.sect3 p {
+    color: white;
+    text-align: center;
+    padding: 0 20% 0;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.cards2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 80px 0;
+    background: #2c2c2c; 
+}
+
+.cards2 .car {
+    width: 270px;
+    background: #ff6a00;
+    text-align: center;
+    color: #fff;
+    padding: 30px 15px;
+    border-radius: 8px;
+}
+
+.cards2 img {
+    width: 100px; 
+    margin-bottom: 20px;
+}
+
+.cards2 h3 {
+    margin: 10px 0 20px;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: 'oswald', sans-serif;
+}
+
+.cards2 p {
+    font-size: 16px;
+    padding: 0 10px 20px;
+}
+
+.cards2 button {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 20px;
+    background: #2c2c2c;
+    font-weight: 500;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #ff6a00;
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+    color: white;
+}
+
+@media (max-width: 1279px) {
+    header .menu {
+        padding: 12px 30px;
+    }
+
+    .sect1 {
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .sect1 h1 {
+        font-size: 100px;
+        padding-top: 200px;
+    }
+
+    .sect1 p {
+        font-size: 20px;
+        width: 50%;
+    }
+
+    .sect1 button {
+        padding: 12px 36px;
+        font-size: 16px;
+    }
+
+    .sect2 h2, .sect3 h2 {
+        font-size: 40px;
+    }
+
+    .sect2 p, .sect3 p {
+        font-size: 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .cards2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 50px 0;
+    }
+}
+
+@media (max-width: 920px) {
+    .sect1 {
+        height: 85vh;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .sect1 h1 {
+        font-size: 80px;
+        padding-top: 180px;
+    }
+
+    .sect1 p {
+        font-size: 16px;
+        width: 50%;
+    }
+
+    .sect1 button {
+        padding: 10px 30px;
+        font-size: 14px;
+    }
+
+    .sect2 p, .sect3 p {
+        font-size: 16px;
+    }
+
+    .cards img {
+        height: 250px; 
+    }
+
+    .cards h3 {
+        font-size: 20px;
+    }
+
+    .cards p {
+        font-size: 16px;
+    }
+
+    .cards2 h3{
+        font-size: 22px;
+    }
+
+    .cards2 p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    header .menu img {
+        width: 40px;
+    }
+
+    header .menu {
+        padding: 12px 20px;
+    }
+
+    .sect1 {
+        height: 55vh;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    .sect1 h1 {
+        font-size: 55px;
+        padding-top: 110px;
+    }
+
+    .sect1 p {
+        font-size: 11px;
+        width: 43%;
+    }
+
+    .sect1 button {
+        padding: 6px 20px;
+        font-size: 10px;
+    }
+
+    .sect2 h2, .sect3 h2 {
+        font-size: 30px;
+    }
+
+    .sect2 p, .sect3 p {
+        font-size: 14px;
+        padding: 0 15% 0;
+    }
+
+    .cards .card1, .card2, .card3 {
+        width: 250px;
+    }
+
+    .cards img {
+        height: 220px;
+        width: 100%;
+    }
+
+    .cards h3 {
+        font-size: 18px;
+    }
+
+    .cards p {
+        font-size: 14px;
+        padding: 0 10px 20px;
+    }
+
+    .cards2 .car {
+        width: 250px;
+        padding: 25px 10px;
+    }
+
+    .cards2 img {
+        width: 90px; 
+        margin-bottom: 20px;
+    }
+
+    .cards2 h3{
+        font-size: 20px;
+    }
+
+    .cards2 p {
+        font-size: 14px;
+        padding: 0 10px 20px;
+    }
+
+    .cards2 button {
+        font-size: 16px;
+        padding: 10px 0;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header .menu img {
+        width: 30px;
+    }
+
+    header .menu {
+        padding: 12px 15px;
+    }
+
+    .sect1 {
+        height: 40vh;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .sect1 h1 {
+        font-size: 35px;
+        padding-top: 85px;
+    }
+
+    .sect1 p {
+        font-size: 7px;
+        width: 45%;
+    }
+
+    .sect1 button {
+        padding: 6px 20px;
+        font-size: 8px;
+    }
+
+    .sect2 h2, .sect3 h2 {
+        font-size: 25px;
+    }
+
+    .sect2 p, .sect3 p {
+        font-size: 12px;
+        padding: 0 10% 0;
+    }
+
+    .cards .card1, .card2, .card3 {
+        width: 200px;
+    }
+
+    .cards img {
+        height: 200px;
+        width: 100%;
+    }
+
+    .cards h3 {
+        font-size: 14px;
+    }
+
+    .cards p {
+        font-size: 10px;
+        padding: 0 10px 20px;
+    }
+
+    .cards2 img {
+        width: 80px; 
+        margin-bottom: 15px;
+    }
+
+    .cards2 .car {
+        width: 220px;
+        padding: 20px 10px;
+    }
+
+    .cards2 h3{
+        font-size: 18px;
+    }
+
+    .cards2 p {
+        font-size: 10px;
+        padding: 0 10px 20px;
+    }
+
+    .cards2 button {
+        font-size: 16px;
+        padding: 10px 0;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
